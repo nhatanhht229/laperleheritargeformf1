@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://la-perle-agent-form.vercel.app/sitemap.xml

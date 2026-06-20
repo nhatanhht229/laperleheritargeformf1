@@ -1,0 +1,11 @@
+.vercel
+node_modules/
+.npm-cache/
+dist/
+public/Thumb.png
+qa-*.html
+qa-*.png
+design-qa.md
+dev-server.log
+dev-server.error.log
+.DS_Store

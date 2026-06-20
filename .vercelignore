@@ -1,0 +1,9 @@
+public/Thumb.png
+dist
+qa-*.html
+qa-*.png
+design-qa.md
+GOOGLE_SHEETS_SETUP.md
+google-apps-script.gs
+dev-server.log
+dev-server.error.log
